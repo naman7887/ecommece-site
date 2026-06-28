@@ -1,0 +1,95 @@
+.page {
+  padding: var(--space-xl) 0;
+}
+
+/* Toolbar */
+.toolbar {
+  display: flex;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-md);
+}
+
+.search {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px var(--space-md);
+  border: 1.5px solid var(--clr-border);
+  border-radius: var(--radius-full);
+  font-size: 0.9rem;
+  background: var(--clr-surface);
+  color: var(--clr-text);
+  transition: border-color var(--transition);
+  outline: none;
+}
+.search:focus {
+  border-color: var(--clr-accent);
+}
+
+.select {
+  padding: 10px var(--space-md);
+  border: 1.5px solid var(--clr-border);
+  border-radius: var(--radius-full);
+  font-size: 0.875rem;
+  background: var(--clr-surface);
+  color: var(--clr-text);
+  cursor: pointer;
+  outline: none;
+  transition: border-color var(--transition);
+}
+.select:focus {
+  border-color: var(--clr-accent);
+}
+
+/* Count */
+.count {
+  font-size: 0.875rem;
+  color: var(--clr-text-muted);
+  margin-bottom: var(--space-lg);
+}
+.count strong { color: var(--clr-text); }
+.count em     { color: var(--clr-accent); font-style: normal; font-weight: 600; }
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: var(--space-lg);
+}
+
+/* Empty */
+.empty {
+  text-align: center;
+  padding: var(--space-2xl) 0;
+  color: var(--clr-text-muted);
+}
+
+.resetBtn {
+  margin-top: var(--space-md);
+  padding: 10px 28px;
+  border-radius: var(--radius-full);
+  border: 2px solid var(--clr-accent);
+  color: var(--clr-accent);
+  font-weight: 600;
+  font-size: 0.875rem;
+  background: transparent;
+  transition: all var(--transition);
+}
+.resetBtn:hover {
+  background: var(--clr-accent);
+  color: #fff;
+}
+
+/* Error */
+.error {
+  text-align: center;
+  padding: var(--space-2xl);
+  color: var(--clr-accent);
+  font-weight: 500;
+}
+
+@media (max-width: 640px) {
+  .toolbar { flex-direction: column; }
+  .search, .select { width: 100%; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: var(--space-md); }
+}

@@ -1,0 +1,146 @@
+.page  { padding: var(--space-xl) 0 var(--space-2xl); }
+.inner { display: flex; flex-direction: column; gap: var(--space-xl); }
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--clr-text-muted);
+  transition: color var(--transition);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.back:hover { color: var(--clr-accent); }
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2xl);
+  align-items: start;
+}
+
+/* Gallery */
+.gallery { display: flex; flex-direction: column; gap: var(--space-md); }
+
+.mainImg {
+  position: relative;
+  background: #f0f0f4;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-xl);
+}
+.mainImg img {
+  width: 100%; height: 100%;
+  object-fit: contain;
+}
+
+.discBadge {
+  position: absolute;
+  top: var(--space-md); left: var(--space-md);
+  background: var(--clr-accent);
+  color: #fff;
+  font-size: .75rem; font-weight: 700;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+}
+
+.thumbs {
+  display: flex;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+.thumb {
+  width: 72px; height: 72px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--clr-border);
+  overflow: hidden;
+  background: #f0f0f4;
+  padding: 4px;
+  transition: border-color var(--transition);
+  cursor: pointer;
+}
+.thumb img { width: 100%; height: 100%; object-fit: contain; }
+.thumbActive { border-color: var(--clr-accent); }
+
+/* Info */
+.info { display: flex; flex-direction: column; gap: var(--space-md); }
+
+.category {
+  font-size: .75rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .08em;
+  color: var(--clr-accent);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  line-height: 1.25;
+  color: var(--clr-text);
+}
+
+.brand { font-size: .875rem; color: var(--clr-text-muted); }
+
+.ratingRow { display: flex; align-items: center; gap: var(--space-sm); }
+.stars     { font-size: 1.1rem; }
+.ratingVal { font-weight: 700; font-size: .9rem; }
+.ratingCount { font-size: .8rem; color: var(--clr-text-muted); }
+
+.priceBlock { display: flex; align-items: baseline; gap: var(--space-md); }
+.finalPrice { font-size: 2rem; font-weight: 700; color: var(--clr-text); }
+.origPrice  { font-size: 1rem; color: var(--clr-text-muted); text-decoration: line-through; }
+
+.desc { font-size: .925rem; color: var(--clr-text-muted); line-height: 1.7; }
+
+/* Meta list */
+.meta { display: flex; flex-direction: column; gap: var(--space-sm); }
+.meta li {
+  display: flex;
+  justify-content: space-between;
+  font-size: .875rem;
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px solid var(--clr-border);
+}
+.meta li span { color: var(--clr-text-muted); }
+
+/* Actions */
+.actions { display: flex; flex-direction: column; gap: var(--space-sm); margin-top: var(--space-sm); }
+
+/* Reviews */
+.reviews { border-top: 1px solid var(--clr-border); padding-top: var(--space-xl); }
+.reviewsTitle {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  margin-bottom: var(--space-lg);
+}
+.reviewGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-lg);
+}
+.reviewCard {
+  background: var(--clr-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+  display: flex; flex-direction: column; gap: var(--space-sm);
+}
+.reviewHeader { display: flex; justify-content: space-between; align-items: center; }
+.reviewer     { font-weight: 600; font-size: .9rem; }
+.reviewStars  { color: var(--clr-star); font-size: .9rem; letter-spacing: 2px; }
+.reviewComment { font-size: .875rem; color: var(--clr-text-muted); line-height: 1.6; }
+.reviewDate   { font-size: .75rem; color: var(--clr-text-muted); margin-top: auto; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; gap: var(--space-xl); }
+  .title { font-size: 1.4rem; }
+  .finalPrice { font-size: 1.5rem; }
+}

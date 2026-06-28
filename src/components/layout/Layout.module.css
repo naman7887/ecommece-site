@@ -1,0 +1,19 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+  padding-top: 70px;
+}
+
+.footer {
+  background: var(--clr-primary);
+  color: rgba(255,255,255,.45);
+  text-align: center;
+  padding: var(--space-lg);
+  font-size: 0.8rem;
+  margin-top: auto;
+}
